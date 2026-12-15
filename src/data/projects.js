@@ -1,103 +1,135 @@
 /**
- * GAG PORTFOLIO — PROJECTS
+ * GAG PORTFOLIO — CONTENT
  * --------------------------------------------------
- * Yahan apne projects add/edit karo.
- * Har project object mein ye fields hain:
- *  - title: project ka naam
- *  - description: short description
- *  - tags: technologies / category
- *  - image: screenshot URL ya image path (public folder mein rakh kar /image.png use karo)
- *  - liveUrl: live project link (khali "" chhor do agar nahi hai)
- *  - repoUrl: GitHub/code link (khali "" chhor do agar nahi hai)
- *  - featured: true karo agar project ko bara dikhana hai
+ * Yahan apna content edit karo.
  */
-
-export const projects = [
-  {
-    title: "Project One",
-    description:
-      "A bold, high-performance web experience built with modern tools. Replace this with your real project details.",
-    tags: ["React", "UI/UX", "Frontend"],
-    image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1400&auto=format&fit=crop",
-    liveUrl: "#",
-    repoUrl: "#",
-    featured: true,
-  },
-  {
-    title: "Project Two",
-    description:
-      "A clean and powerful application focused on speed, usability, and sharp visuals. Add your own project here.",
-    tags: ["JavaScript", "API", "Web App"],
-    image:
-      "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1400&auto=format&fit=crop",
-    liveUrl: "#",
-    repoUrl: "#",
-    featured: true,
-  },
-  {
-    title: "Project Three",
-    description:
-      "An interactive product concept with strong branding and smooth user flow. Swap this with your work.",
-    tags: ["Branding", "Design", "Development"],
-    image:
-      "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?q=80&w=1400&auto=format&fit=crop",
-    liveUrl: "#",
-    repoUrl: "#",
-    featured: false,
-  },
-  {
-    title: "Project Four",
-    description:
-      "A modern landing experience crafted to convert and leave a lasting impression. Your project goes here.",
-    tags: ["Landing Page", "Animation", "Frontend"],
-    image:
-      "https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1400&auto=format&fit=crop",
-    liveUrl: "#",
-    repoUrl: "#",
-    featured: false,
-  },
-  {
-    title: "Project Five",
-    description:
-      "A feature-rich build with attention to detail and performance. Replace with your real project info.",
-    tags: ["Full Stack", "Dashboard", "Product"],
-    image:
-      "https://images.unsplash.com/photo-1551650975-87deedd944c3?q=80&w=1400&auto=format&fit=crop",
-    liveUrl: "#",
-    repoUrl: "#",
-    featured: false,
-  },
-  {
-    title: "Project Six",
-    description:
-      "A creative digital solution designed to stand out. Showcase your best work in this slot.",
-    tags: ["Creative", "Web", "UI"],
-    image:
-      "https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=1400&auto=format&fit=crop",
-    liveUrl: "#",
-    repoUrl: "#",
-    featured: false,
-  },
-];
 
 export const siteConfig = {
   name: "GAG",
   fullName: "GAG Portfolio",
-  tagline: "I BUILD DIGITAL EXPERIENCES THAT HIT HARD.",
-  heroSub:
-    "A creative developer crafting bold, high-impact web experiences. Turning ideas into sharp, memorable products.",
-  about:
-    "I'm GAG — a developer who believes the web should never be boring. I build fast, beautiful, and unapologetically bold digital products. From concept to launch, I focus on clean code, striking visuals, and experiences people actually remember.",
+  role: "Creative Developer",
+  location: "Based in Pakistan",
+  intro:
+    "I build digital experiences — from modern websites to bold web products — focused on clarity, performance, and strong visual impact.",
+  availability: "Available for work.",
   email: "hello@gag.dev",
-  socials: {
-    github: "https://github.com/",
-    linkedin: "https://linkedin.com/",
-    twitter: "https://x.com/",
-  },
+  phone: "",
+  socials: [
+    { label: "GitHub", href: "https://github.com/" },
+    { label: "LinkedIn", href: "https://linkedin.com/" },
+    { label: "X / Twitter", href: "https://x.com/" },
+  ],
+  about:
+    "I'm GAG, a developer who loves building clean, bold, and memorable web experiences. I focus on turning ideas into fast, usable products with strong visual character and solid frontend craft.",
   stats: [
-    { value: "10+", label: "Projects Built" },
+    { value: "10+", label: "Projects built" },
     { value: "100%", label: "Passion" },
-    { value: "24/7", label: "Creative Mode" },
+    { value: "24/7", label: "Creative mode" },
+    { value: "∞", label: "Learning mindset" },
+  ],
+  services: [
+    {
+      title: "Web Development",
+      items: ["Custom websites", "Landing pages", "Frontend development", "Responsive UI"],
+    },
+    {
+      title: "UI Implementation",
+      items: ["Design to code", "Component systems", "Animations & interactions", "Performance polish"],
+    },
+    {
+      title: "Product Build",
+      items: ["Portfolio sites", "Business websites", "Web apps", "Deploy & launch"],
+    },
+  ],
+  stack: [
+    { name: "React", note: "Frontend" },
+    { name: "JavaScript", note: "Core language" },
+    { name: "HTML / CSS", note: "Web fundamentals" },
+    { name: "Tailwind CSS", note: "Styling" },
+    { name: "Vite", note: "Build tool" },
+    { name: "Cloudflare", note: "Deploy" },
+  ],
+  experience: [
+    {
+      role: "Creative Developer",
+      place: "Freelance / Personal Projects",
+      period: "2024 — Present",
+      desc: "Building modern web experiences, portfolios, and digital products with a focus on clean UI and strong frontend execution.",
+    },
+    {
+      role: "Frontend Builder",
+      place: "Independent Work",
+      period: "2023 — 2024",
+      desc: "Created responsive websites and practiced turning ideas into real, usable interfaces.",
+    },
   ],
 };
+
+/**
+ * PROJECTS
+ * --------------------------------------------------
+ * Apne projects yahan add karo. Right side gallery me show honge.
+ * image: screenshot URL ya /public me image ka path (e.g. "/myproject.png")
+ */
+export const projects = [
+  {
+    title: "Project One",
+    category: "Web Development",
+    year: "2026",
+    description: "A bold web experience built with modern frontend tools.",
+    image:
+      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1400&auto=format&fit=crop",
+    liveUrl: "#",
+    repoUrl: "#",
+  },
+  {
+    title: "Project Two",
+    category: "UI / Frontend",
+    year: "2026",
+    description: "A clean product interface focused on speed and usability.",
+    image:
+      "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1400&auto=format&fit=crop",
+    liveUrl: "#",
+    repoUrl: "#",
+  },
+  {
+    title: "Project Three",
+    category: "Landing Page",
+    year: "2025",
+    description: "A sharp landing page with strong visual direction.",
+    image:
+      "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?q=80&w=1400&auto=format&fit=crop",
+    liveUrl: "#",
+    repoUrl: "#",
+  },
+  {
+    title: "Project Four",
+    category: "Web App",
+    year: "2025",
+    description: "An interactive app concept with smooth user flow.",
+    image:
+      "https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1400&auto=format&fit=crop",
+    liveUrl: "#",
+    repoUrl: "#",
+  },
+  {
+    title: "Project Five",
+    category: "Dashboard",
+    year: "2025",
+    description: "A feature-rich interface with attention to detail.",
+    image:
+      "https://images.unsplash.com/photo-1551650975-87deedd944c3?q=80&w=1400&auto=format&fit=crop",
+    liveUrl: "#",
+    repoUrl: "#",
+  },
+  {
+    title: "Project Six",
+    category: "Creative Build",
+    year: "2024",
+    description: "A creative digital build made to stand out.",
+    image:
+      "https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=1400&auto=format&fit=crop",
+    liveUrl: "#",
+    repoUrl: "#",
+  },
+];
